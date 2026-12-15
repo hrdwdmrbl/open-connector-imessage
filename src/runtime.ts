@@ -1,8 +1,8 @@
-import type { ProviderRuntimeHandler } from "../provider-executors.ts";
 import type { ImsgContext } from "./process.ts";
+import type { ProviderRuntimeHandler } from "./types.ts";
 
+import { ProviderRequestError } from "@oomol-lab/open-connector/provider";
 import { z } from "zod";
-import { ProviderRequestError } from "../provider-runtime.ts";
 import { attachmentMetadata, downloadAttachment } from "./attachments.ts";
 import { chatDetails, databaseIdentity, messageRowId, messageAttachments, messageSourceFields } from "./database.ts";
 import { imsgError, parseImsgRequest, runImsg } from "./process.ts";

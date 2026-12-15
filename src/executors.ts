@@ -1,6 +1,6 @@
-import type { ProviderExecutors } from "../../core/types.ts";
+import type { ProviderExecutors } from "./types.ts";
 
-import { defineProviderExecutors } from "../provider-executors.ts";
+import { defineProviderExecutors } from "@oomol-lab/open-connector/provider";
 import { createImsgContext } from "./process.ts";
 import { imessageLocalHandlers } from "./runtime.ts";
 

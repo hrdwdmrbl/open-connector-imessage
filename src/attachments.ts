@@ -1,6 +1,7 @@
 import type { AttachmentRow } from "./database.ts";
 import type { ImsgContext } from "./process.ts";
 
+import { ProviderRequestError } from "@oomol-lab/open-connector/provider";
 import { execFile } from "node:child_process";
 import { createHash } from "node:crypto";
 import { constants } from "node:fs";
@@ -8,7 +9,6 @@ import { lstat, realpath, open, mkdtemp, writeFile, readFile, rm, stat } from "n
 import { homedir, tmpdir } from "node:os";
 import { basename, dirname, join, relative, isAbsolute, sep } from "node:path";
 import { promisify } from "node:util";
-import { ProviderRequestError } from "../provider-runtime.ts";
 
 const execute = promisify(execFile);
 

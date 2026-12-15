@@ -1,9 +1,6 @@
-import type { ProviderDefinition } from "../../core/types.ts";
+import type { ProviderDefinition } from "./types.ts";
 
 import { imessageLocalActions } from "./actions.ts";
-
-/** Requires a macOS Node.js host and the separately installed imsg CLI. */
-export const nodeOnly = true;
 
 export const provider: ProviderDefinition = {
   service: "imessage_local",

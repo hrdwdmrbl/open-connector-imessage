@@ -1,10 +1,11 @@
-import type { TransitFileWriter } from "../../core/types.ts";
+import type { TransitFileWriter } from "./types.ts";
 
+import { ProviderRequestError } from "@oomol-lab/open-connector/provider";
 import { execFile } from "node:child_process";
 import { stat } from "node:fs/promises";
 import { isAbsolute } from "node:path";
 import { z } from "zod";
-import { isAbortLikeError, ProviderRequestError } from "../provider-runtime.ts";
+import { isAbortLikeError } from "./support.ts";
 
 export interface ImsgContext {
   executable: string;

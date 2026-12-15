@@ -1,11 +1,11 @@
 import type { ImsgContext } from "./process.ts";
 
+import { ProviderRequestError } from "@oomol-lab/open-connector/provider";
 import { createHash } from "node:crypto";
 import { stat } from "node:fs/promises";
 import { isAbsolute } from "node:path";
 import { DatabaseSync } from "node:sqlite";
 import { z } from "zod";
-import { ProviderRequestError } from "../provider-runtime.ts";
 import { imsgError } from "./process.ts";
 
 export interface AttachmentRow {
